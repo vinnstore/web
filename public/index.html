@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Dokter AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        Dokter AI
+        <span>Konsultasi cepat & aman</span>
+    </div>
+
+    <div class="category">
+        <button onclick="quickMessage('Saya demam')">Demam</button>
+        <button onclick="quickMessage('Saya sakit kepala')">Sakit Kepala</button>
+        <button onclick="quickMessage('Saya batuk')">Batuk</button>
+        <button onclick="quickMessage('Saya sakit perut')">Sakit Perut</button>
+    </div>
+
+    <div class="chat-box" id="chatBox"></div>
+    <div class="typing" id="typing"></div>
+
+    <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Tulis keluhan anda...">
+        <button onclick="sendMessage()">Kirim</button>
+    </div>
+
+    <div class="disclaimer">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
